@@ -24,7 +24,7 @@ public class GetEventList
                     logger.LogInformation($"Task {i} has completed!");
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 logger.LogInformation("Task was CANCELLED!");
             }
