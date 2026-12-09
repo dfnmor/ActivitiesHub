@@ -6,7 +6,10 @@ public static class DbInitializer
 {
     public static async Task SeedDataAsync(AppDbContext context)
     {
-        if (context.Events.Any()) return;
+        if (context.Events.Any())
+        {
+            return;
+        }
 
         var events = new List<Event>
         {

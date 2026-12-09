@@ -12,7 +12,11 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace EventsHub.Persistence.Migrations
 {
     [DbContext(typeof(AppDbContext))]
+<<<<<<<< HEAD:src/EventsHub.Persistence/Migrations/20261209033947_InitialCreate.Designer.cs
     [Migration("20261209033947_InitialCreate")]
+========
+    [Migration("20261118133433_InitialCreate")]
+>>>>>>>> 5533a0b (feat(containers): migrate persistence from SQLite to PostgreSQL):src/EventsHub.Persistence/Migrations/20261118133433_InitialCreate.Designer.cs
     partial class InitialCreate
     {
         /// <inheritdoc />
